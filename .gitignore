@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.pyo
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+*.eggs/
+dist/
+build/
+*.log
+*.sqlite3
+venv/
+.env
+.env.*
+
+# FastAPI/uvicorn
+instance/
+*.db
+*.sqlite
+*.pid
+
+# Alembic migrations
+migrations/versions/*.pyc
+migrations/versions/__pycache__/
+
+# Jupyter
+.ipynb_checkpoints
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+
+# Pytest
+.cache/
+
+# Coverage reports
+htmlcov/
+.coverage*
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Custom
+/scripts/.temp/
+
+# Cursor
+**/.cursor/
